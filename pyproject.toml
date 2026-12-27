@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evalgate"
+version = "0.2.0"
+description = "Guardrails and a ship/no-ship gate for LLM classifiers"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Joseph Kunz" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+evalgate = "evalgate.cli:main"
+
+[tool.setuptools]
+packages = ["evalgate"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
