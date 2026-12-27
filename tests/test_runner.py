@@ -58,7 +58,8 @@ def test_bad_case_files(tmp_path, body, msg):
 
 
 def _report(rows):
-    return {"results": {str(i): {"expected": "a", "got": got, "status": status} for i, (got, status) in enumerate(rows)}}
+    results = {str(i): {"expected": "a", "got": got, "status": status} for i, (got, status) in enumerate(rows)}
+    return {"results": results}
 
 
 RIGHT, WRONG, HELD = ("a", "accepted"), ("b", "accepted"), (None, "needs_review")
