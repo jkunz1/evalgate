@@ -41,7 +41,10 @@ def cmd_run(args) -> int:
 
 def cmd_compare(args) -> int:
     ok, problems = runner.compare(
-        json.loads(args.base.read_text()), json.loads(args.new.read_text()), args.max_recall_drop
+        json.loads(args.base.read_text()),
+        json.loads(args.new.read_text()),
+        args.max_recall_drop,
+        min_coverage=args.min_coverage,
     )
     print("PASS" if ok else "FAIL")
     for p in problems:
@@ -64,6 +67,7 @@ def main(argv=None) -> int:
     c.add_argument("base", type=Path)
     c.add_argument("new", type=Path)
     c.add_argument("--max-recall-drop", type=float, default=0.05)
+    c.add_argument("--min-coverage", type=float, default=0.5, help="share of each label that must be answered")
     args = ap.parse_args(argv)
     try:
         return cmd_run(args) if args.cmd == "run" else cmd_compare(args)

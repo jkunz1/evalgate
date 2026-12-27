@@ -9,6 +9,8 @@ input -> kill switch -> redact PII -> model -> validate output -> accept
                                                      \-> send to a person
 ```
 
+Built with help from Instinct, an AI assistant.
+
 ## Run it
 
 Python 3.10+.
@@ -16,7 +18,7 @@ Python 3.10+.
 ```
 python -m evalgate run --model keywords --out /tmp/kw.json
 python -m evalgate run --model nb --min-confidence 0.7 --out /tmp/nb.json
-python -m evalgate compare /tmp/kw.json /tmp/nb.json     # exit 1 means don't ship
+python -m evalgate compare /tmp/kw.json /tmp/nb.json     # PASS; exit 1 means don't ship
 ```
 
 To test an LLM, set `ANTHROPIC_API_KEY` and pass a model id as `--model`
@@ -59,7 +61,9 @@ there is no reason to send them.
 **The gate cares about wrong answers that get accepted.** It runs McNemar's exact
 test on cases that changed between confidently wrong and not, so a one-case wobble
 does not block a release, and checks recall per label so an average cannot hide one
-category collapsing.
+category collapsing. Recall here is over the cases a run answered: sending one to a
+person is not a miss. So that a model cannot pass by answering nothing, each label
+also needs at least half its cases answered (`--min-coverage`).
 
 ## Limits
 

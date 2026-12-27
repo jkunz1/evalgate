@@ -68,13 +68,38 @@ def evaluate(guard: Guard, cases: list[dict]) -> dict:
     }
 
 
-def compare(base: dict, new: dict, max_recall_drop: float = 0.05, alpha: float = 0.05) -> tuple[bool, list[str]]:
+def decided(report: dict) -> dict[str, dict]:
+    """Per label: how much was answered automatically, and how much of that was right.
+
+    Cases sent to review are neither hits nor misses here. A person handles them.
+    """
+    rows: dict[str, list[dict]] = {}
+    for r in report["results"].values():
+        rows.setdefault(r["expected"], []).append(r)
+    out = {}
+    for label, cases in rows.items():
+        auto = [r for r in cases if r["status"] == "accepted"]
+        right = sum(r["got"] == r["expected"] for r in auto)
+        out[label] = {"coverage": len(auto) / len(cases), "recall": right / len(auto) if auto else None}
+    return out
+
+
+def compare(
+    base: dict,
+    new: dict,
+    max_recall_drop: float = 0.05,
+    alpha: float = 0.05,
+    min_coverage: float = 0.5,
+) -> tuple[bool, list[str]]:
     """Return (ok to ship, reasons). Both reports must cover the same cases.
 
     Sending a case to review is safe. Accepting a wrong answer is not. So the
     gate looks at *harmful* changes (cases that are now confidently wrong and
-    weren't before), then at per-label recall so an average can't hide one
-    category falling apart.
+    weren't before), then at per-label recall on the cases each run actually
+    answered, so an average can't hide one category falling apart.
+
+    Ignoring reviewed cases would let a model pass by answering almost nothing,
+    hence the separate floor on how much of each label gets answered.
     """
     a, b = base["results"], new["results"]
     if a.keys() != b.keys():
@@ -88,8 +113,13 @@ def compare(base: dict, new: dict, max_recall_drop: float = 0.05, alpha: float =
     problems = []
     if newly > fixed and mcnemar_exact(newly, fixed) < alpha:
         problems.append(f"more wrong answers accepted: {newly} new against {fixed} fixed")
-    for label, old in base["per_label"].items():
-        drop = old["recall"] - new["per_label"].get(label, {}).get("recall", 0.0)
-        if drop > max_recall_drop:
-            problems.append(f"{label} recall down {drop:.1%}")
+    before, after = decided(base), decided(new)
+    for label, now in sorted(after.items()):
+        old = before[label]
+        if now["coverage"] < min(min_coverage, old["coverage"]):
+            problems.append(f"{label}: only {now['coverage']:.0%} answered, the rest sent to review")
+        if old["recall"] is not None and now["recall"] is not None:
+            drop = old["recall"] - now["recall"]
+            if drop > max_recall_drop:
+                problems.append(f"{label} recall down {drop:.1%}")
     return not problems, problems
