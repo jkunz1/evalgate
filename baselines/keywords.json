@@ -1,0 +1,2008 @@
+{
+ "cases": 327,
+ "accepted": 327,
+ "coverage": 1.0,
+ "correct": 204,
+ "accuracy_on_accepted": 0.6239,
+ "accuracy_ci95": [
+  0.5702,
+  0.6746
+ ],
+ "review_reasons": {},
+ "per_label": {
+  "cftc": {
+   "precision": 0.973,
+   "recall": 0.5806,
+   "n": 62
+  },
+  "fdic": {
+   "precision": 0.8182,
+   "recall": 0.3803,
+   "n": 71
+  },
+  "fed": {
+   "precision": 0.4107,
+   "recall": 0.7667,
+   "n": 60
+  },
+  "fincen": {
+   "precision": 0.9048,
+   "recall": 0.4872,
+   "n": 39
+  },
+  "occ": {
+   "precision": 0.963,
+   "recall": 0.6341,
+   "n": 41
+  },
+  "sec": {
+   "precision": 0.5155,
+   "recall": 0.9259,
+   "n": 54
+  }
+ },
+ "results": {
+  "01-28692": {
+   "expected": "occ",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "02-10277": {
+   "expected": "occ",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "02-13556": {
+   "expected": "occ",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "03-2641": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "04-18681": {
+   "expected": "occ",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "04-24735": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "04-8026": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "04-9360": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2011-18231": {
+   "expected": "occ",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2011-18309": {
+   "expected": "fincen",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2011-2747": {
+   "expected": "occ",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2011-4048": {
+   "expected": "fincen",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2011-4061": {
+   "expected": "fincen",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2011-9821": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2012-1274": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2012-17065": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2012-27660": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2012-31267": {
+   "expected": "occ",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2012-5187": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2012-6811": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2013-15174": {
+   "expected": "occ",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2014-00639": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2014-11473": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2014-14416": {
+   "expected": "occ",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2014-17172": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2014-21224": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-01499": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-09572": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-09894": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-11229": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-16514": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-18552": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-21318": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-24912": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-27289": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-27293": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-27294": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2015-32378": {
+   "expected": "fincen",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-03658": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-03830": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-04412": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-07345": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-10529": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-11181": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-15096": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-20328": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-23366": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-25249": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-26062": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-27898": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-30502": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-30666": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2016-30725": {
+   "expected": "occ",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2017-01637": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2017-14026": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2017-21951": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2017-27325": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2017-28245": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-04480": {
+   "expected": "cftc",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-06161": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-06920": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-10902": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-10995": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-11243": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-16079": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-16133": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-16548": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-18618": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-19955": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-20029": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-24464": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-24667": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-25350": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-25602": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-25660": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-28137": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2018-28424": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-00484": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-01667": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-01852": {
+   "expected": "cftc",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-02761": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-03503": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-04515": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-06063": {
+   "expected": "fed",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-06109": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-06534": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-07537": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-08253": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-08898": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-09687": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-09948": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-13828": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-13970": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-15258": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-15502": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-17175": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-17535": {
+   "expected": "occ",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-20588": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-20610": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-20770": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-21156": {
+   "expected": "fincen",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-21322": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-21324": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-21554": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-21843": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-21978": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-22094": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-23036": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-23697": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-24491": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-24581": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-24959": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-25566": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-25897": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-26066": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-27103": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-27116": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-27579": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-27717": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2019-27895": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-01065": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-01298": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-04405": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-04826": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-04938": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-05097": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-05441": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-05805": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-06153": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-06293": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-06482": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-06506": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-08361": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-08552": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-08601": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-08603": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-09044": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-09665": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-13083": {
+   "expected": "occ",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-14114": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-14343": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-14381": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-15367": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-15997": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-16464": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-17144": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-18222": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-18812": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-18816": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-20527": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-21000": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-21306": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-22463": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-23167": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-23810": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-24436": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-24659": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-24660": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-24662": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-25332": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-25830": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-25870": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-26527": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-27944": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-28196": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-28453": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2020-28943": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-00037": {
+   "expected": "fdic",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-00101": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-00371": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-01919": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-02028": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-03456": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-03596": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-06724": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-06912": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-10711": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-12972": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-12973": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-15327": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-15732": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-16826": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-19280": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-20731": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-24449": {
+   "expected": "cftc",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-25910": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-26528": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-26548": {
+   "expected": "fincen",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-27532": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2021-28445": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-03143": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-03145": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-03223": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-04384": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-06583": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-08232": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-09860": {
+   "expected": "occ",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-10903": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-12792": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-14683": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-15763": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-16683": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-16684": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-17316": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-17736": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-20288": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-21838": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-22295": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-22670": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-22818": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-26065": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2022-27031": {
+   "expected": "fincen",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-02043": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-02235": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-03467": {
+   "expected": "sec",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-03566": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-03661": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-03681": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-05767": {
+   "expected": "sec",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-06330": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-06446": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-08609": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-12591": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-12592": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-13446": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-14361": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-14457": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-14556": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-15171": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-16386": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-16572": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-17747": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-18694": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-20268": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-20690": {
+   "expected": "sec",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-22324": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-23050": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-23398": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-23853": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-25048": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-26212": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2023-28629": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-00481": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-02070": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-02565": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-04107": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-04117": {
+   "expected": "cftc",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-06865": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-07876": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-13982": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-15095": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-17327": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-17351": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-17563": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-18445": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-19198": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-19229": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-21560": {
+   "expected": "occ",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-21867": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-22565": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-23105": {
+   "expected": "cftc",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-23430": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-25570": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-26981": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-30494": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2024-31178": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-01724": {
+   "expected": "cftc",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-01923": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-03351": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-04064": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-04088": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-04099": {
+   "expected": "fincen",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-06863": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-07837": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-12973": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-13568": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-14132": {
+   "expected": "fdic",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-17402": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-19927": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-20204": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-22583": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-22807": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-23248": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-23390": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2025-23837": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-00603": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-02454": {
+   "expected": "cftc",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-03459": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-03460": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-03818": {
+   "expected": "fed",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-04202": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-04275": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-06229": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-06271": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-06996": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-07474": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-07651": {
+   "expected": "sec",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-08721": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-09327": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-10132": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-10222": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-10376": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-11466": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-12006": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-13123": {
+   "expected": "fdic",
+   "got": "fdic",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-13919": {
+   "expected": "fed",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-14540": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-14635": {
+   "expected": "cftc",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-16576": {
+   "expected": "fincen",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-17416": {
+   "expected": "cftc",
+   "got": "cftc",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-17649": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-17865": {
+   "expected": "fdic",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-17871": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-18190": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-18424": {
+   "expected": "sec",
+   "got": "sec",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-19006": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-19290": {
+   "expected": "cftc",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-19310": {
+   "expected": "fdic",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-19860": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-19899": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "2026-20037": {
+   "expected": "fed",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "98-24969": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "98-743": {
+   "expected": "fincen",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  },
+  "99-19259": {
+   "expected": "fincen",
+   "got": "fincen",
+   "status": "accepted",
+   "why": ""
+  },
+  "E7-11014": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "E8-4382": {
+   "expected": "occ",
+   "got": "occ",
+   "status": "accepted",
+   "why": ""
+  },
+  "E8-5724": {
+   "expected": "occ",
+   "got": "fed",
+   "status": "accepted",
+   "why": ""
+  }
+ }
+}
